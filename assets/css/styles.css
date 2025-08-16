@@ -1,0 +1,20 @@
+
+.display-flex{
+    display: flex;
+}
+
+.justify-content-center{
+    justify-content: center;
+}
+
+.background-brown{
+    background-color: brown;
+}
+
+.text-aliceblue{
+    color: aliceblue;
+}
+
+.round-1{
+    border-radius: .3rem;
+}
